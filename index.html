@@ -121,18 +121,44 @@
   @keyframes fd{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
   .toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:#0F172A;color:#fff;font-size:13px;
     padding:9px 14px;border-radius:9px;z-index:50;max-width:92vw}
+  .mcard{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:1px solid var(--border);background:#fff;border-radius:12px;padding:11px 12px;margin-bottom:8px}
+  .mcard:hover{border-color:var(--navy)}
+  .mcard .ic{font-size:20px;width:28px;text-align:center;flex-shrink:0}
+  .mcard .tt{flex:1;min-width:0} .mcard .tt b{display:block;font-size:14px} .mcard .tt span{display:block;font-size:12px;color:var(--muted)}
+  .mcard.hero{border:2px solid var(--navy);background:#EFF6FF}
+  .badge{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:2px 7px;white-space:nowrap}
+  .badge.kepala{background:#ECFDF5;color:#065F46;border:1px solid #6EE7B7}
+  .badge.kilat{background:#FEFCE8;color:#713F12;border:1px solid #FACC15}
+  .badge.tabel{background:#EFF6FF;color:#1E3A8A;border:1px solid #BFDBFE}
+  .sub-h{font-weight:800;font-size:13px;color:var(--navy);letter-spacing:.04em;text-transform:uppercase;margin:18px 0 8px}
+  .kart h2{font-size:18px;margin:0 0 4px}
+  .kart .blk{margin-top:14px}
+  .kart .blk h4{margin:0 0 6px;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--navy)}
+  .kart ul,.kart ol{margin:0;padding-left:20px} .kart li{margin:4px 0;font-size:14.5px}
+  .kart .trick ul{padding-left:18px}
+  .kart .warn{background:var(--rbg);border:1px solid #FCA5A5;border-radius:11px;padding:11px 13px}
+  .kart .warn h4{color:var(--rt)}
+  .kart .ex{background:var(--surface);border:1px solid var(--border);border-radius:11px;padding:11px 13px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px} .chips span{background:#EFF6FF;border:1px solid #BFDBFE;color:var(--navy);border-radius:99px;padding:3px 10px;font-size:12px;font-weight:700}
+  table.pola{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff}
+  table.pola td{border:1px solid var(--border);padding:7px 8px;vertical-align:top}
+  table.pola td:first-child{font-weight:700;width:34%}
+  table.pola .c{color:var(--muted);font-size:12.5px;margin-top:2px}
+  .trikbtn{border:1px solid #FACC15;background:var(--ybg);color:var(--yt);border-radius:7px;padding:3px 9px;font-size:12px;font-weight:700}
   .kbd{font-size:11px;color:var(--muted);text-align:center;margin-top:6px}
-  @media (max-width:480px){ .grid-no{grid-template-columns:repeat(5,1fr)} .kbd{display:none} }
+  @media (max-width:480px){ .tab{font-size:13px;padding:8px 3px} .tab small{font-size:10px} .grid-no{grid-template-columns:repeat(5,1fr)} .kbd{display:none} }
 </style>
 </head>
 <body>
 <div id="app"></div>
 <script src="katalog.js"></script>
+<script src="materi.js"></script>
 <script>
 (function(){
 "use strict";
 var HURUF = "ABCDE";
 var KAT = window.LATIHAN_KATALOG;
+var MAT = window.LATIHAN_MATERI || null;
 var STORE_KEY = "latihanSKD.v1";
 var app = document.getElementById("app");
 
@@ -188,7 +214,7 @@ function statusPaket(key, p){
 }
 
 /* ---------- state tampilan ---------- */
-var st = { view: "home", key: null, p: null, sub: null, soal: [], sesi: null, hint: false, grid: false, konfirmReset: false };
+var st = { kartu: null, kembali: "home", view: "home", key: null, p: null, sub: null, soal: [], sesi: null, hint: false, grid: false, konfirmReset: false };
 
 function toast(msg){
   var t = document.createElement("div"); t.className = "toast"; t.textContent = msg;
@@ -205,7 +231,7 @@ function header(inQuiz){
 
 /* ================= HOME ================= */
 function renderHome(){
-  var tab = store.tab in KAT ? store.tab : "twk";
+  var tab = (store.tab in KAT || (store.tab === "materi" && MAT)) ? store.tab : "twk";
   var h = header(false) + '<main class="fade">';
   h += '<div class="box"><div style="font-weight:800;font-size:17px">Bank Latihan TWK · TIU · TKP</div>'
     + '<div class="muted small" style="margin-top:3px">Setiap materi berisi 5 paket × 10 soal HOTS. Setelah menjawab, kunci, pembahasan, dan trik cepat langsung muncul. Jawabanmu tersimpan di browser ini, jadi bisa dilanjutkan kapan saja.</div></div>';
@@ -227,7 +253,10 @@ function renderHome(){
     var tot = KAT[sub].materi.reduce(function(a, m){ return a + m.paket.length * 10; }, 0);
     h += '<button class="tab' + (sub === tab ? ' on' : '') + '" data-a="tab" data-t="' + sub + '">' + KAT[sub].nama + '<small>' + tot + ' soal siap</small></button>';
   }
-  h += '</div><div class="muted small" style="margin:-4px 0 10px">' + KAT[tab].panjang + '</div>';
+  if (MAT) h += '<button class="tab' + (tab === "materi" ? ' on' : '') + '" data-a="tab" data-t="materi">📘 Materi<small>& Trik</small></button>';
+  h += '</div>';
+  if (tab === "materi") { app.innerHTML = h + hubMateri() + '</main>'; return; }
+  h += '<div class="muted small" style="margin:-4px 0 10px">' + KAT[tab].panjang + '</div>';
 
   KAT[tab].materi.forEach(function(m){
     h += '<div class="materi"><h3>' + m.nama + '</h3><div class="paket-row">';
@@ -291,7 +320,8 @@ function renderKuis(){
 
   // soal
   h += '<div class="box"><div class="qhead"><span class="qlabel">Soal ' + (i + 1) + ' dari ' + soal.length + '</span>'
-    + '<button class="mark' + (tandai ? ' on' : '') + '" data-a="tanda">' + (tandai ? '★ Ditandai' : '☆ Tandai') + '</button></div>'
+    + '<span style="display:flex;gap:6px">' + (MAT && MAT.kartu[st.key] ? '<button class="trikbtn" data-a="kartu" data-id="' + st.key + '" data-b="kuis">💡 Trik materi ini</button>' : '')
+    + '<button class="mark' + (tandai ? ' on' : '') + '" data-a="tanda">' + (tandai ? '★ Ditandai' : '☆ Tandai') + '</button></span></div>'
     + '<div class="qtext">' + q.soal + '</div>' + (q.gambar ? '<div class="fig">' + q.gambar + '</div>' : '') + '</div>';
 
   // pilihan
@@ -383,14 +413,82 @@ function renderRekap(){
   if (adaSalah) h += '<button class="btn btn-primary" data-a="ulangSalah">' + (tkp ? 'Ulangi soal yang belum skor 5' : 'Ulangi soal yang salah / kosong') + '</button>';
   var berikut = info.m.paket.filter(function(x){ return x > st.p; })[0];
   if (berikut) h += '<button class="btn" data-a="buka" data-k="' + st.key + '" data-p="' + berikut + '">Lanjut ke Paket ' + berikut + ' →</button>';
+  if (MAT && MAT.kartu[st.key]) h += '<button class="btn" data-a="kartu" data-id="' + st.key + '" data-b="rekap" style="background:var(--ybg);border-color:#FACC15;color:var(--yt)">📘 Pelajari trik materi ini</button>';
   h += '<button class="btn" data-a="reset">' + (st.konfirmReset ? 'Yakin? Klik sekali lagi untuk menghapus semua jawaban' : 'Ulang paket ini dari awal') + '</button>';
   h += '<button class="btn" data-a="home">Kembali ke menu</button></div></main>';
+  app.innerHTML = h;
+}
+
+/* ================= MATERI & TRIK ================= */
+var LABEL_CORET = { kepala: "🧠 Tanpa coretan", kilat: "✏️ Coretan kilat", tabel: "📋 Tabel kecil" };
+function esc(s){ return String(s); }
+function badge(c){ return c ? '<span class="badge ' + c + '">' + LABEL_CORET[c] + '</span>' : ''; }
+function mcard(id, ic, judul, sub, hero, ekstra){
+  return '<button class="mcard' + (hero ? ' hero' : '') + '" data-a="kartu" data-id="' + id + '" data-b="home"><span class="ic">' + ic + '</span>'
+    + '<span class="tt"><b>' + judul + '</b>' + (sub ? '<span>' + sub + '</span>' : '') + '</span>' + (ekstra || '') + '<span class="muted">›</span></button>';
+}
+function hubMateri(){
+  var h = '<div class="box"><div style="font-weight:800;font-size:16px">Materi & Trik SKD</div>'
+    + '<div class="muted small" style="margin-top:3px">Ringkasan konsep dan trik cepat yang disesuaikan dengan kondisi CAT BKN. Mulai dari tiga kartu pertama, lalu buka kartu materi yang nilainya masih rendah.</div></div>';
+  h += '<div class="sub-h">Mulai di sini</div>';
+  h += mcard("strategi", "⏱️", MAT.strategi.judul, "Urutan TKP → TWK → TIU dan jatah waktu", true);
+  h += mcard("coretan", "✏️", MAT.coretan.judul, "Kapan perlu menulis di kertas buram, kapan tidak", true);
+  h += mcard("cerita", "📖", MAT.cerita.judul, "Anti baca berulang + tabel 17 pola soal cerita", true);
+  h += '<div class="sub-h">Cara umum per subtes</div>';
+  ["tkp", "twk", "tiu"].forEach(function(s){ h += mcard("umum-" + s, s === "tkp" ? "🤝" : s === "twk" ? "🇮🇩" : "🧮", MAT.umum[s].judul, "", false, badge(MAT.umum[s].coretan)); });
+  ["tkp", "twk", "tiu"].forEach(function(sub){
+    h += '<div class="sub-h">Kartu materi ' + KAT[sub].nama + '</div>';
+    KAT[sub].materi.forEach(function(m){ var k = MAT.kartu[m.key]; if (k) h += mcard(m.key, "📄", m.nama, "", false, badge(k.coretan)); });
+  });
+  return h;
+}
+function daftar(arr, tag){ return '<' + (tag || 'ul') + '>' + arr.map(function(x){ return '<li>' + x + '</li>'; }).join('') + '</' + (tag || 'ul') + '>'; }
+function renderKartu(){
+  var id = st.kartu, h = '<header class="top"><div class="brand"><button class="btn" data-a="kembali">← ' + (st.kembali === "kuis" ? 'Kembali ke soal' : st.kembali === "rekap" ? 'Kembali ke rekap' : 'Kembali') + '</button>'
+    + '<div style="min-width:0"><div class="t1">Materi & Trik</div><div class="t2">Ringkas, cepat, sesuai kondisi CAT</div></div></div></header><main class="fade kart">';
+  var foot = '';
+  if (id === "strategi" || id === "coretan") {
+    var d = MAT[id];
+    h += '<h2>' + d.judul + '</h2><div class="trick" style="margin-top:8px"><p>' + d.ringkas + '</p></div>';
+    d.bagian.forEach(function(b){ h += '<div class="blk box"><h4>' + b.h + '</h4>' + daftar(b.isi) + '</div>'; });
+  } else if (id === "cerita") {
+    var c = MAT.cerita;
+    h += '<h2>' + c.judul + '</h2> ' + badge("kilat");
+    h += '<div class="blk box"><h4>Lima langkah</h4>' + daftar(c.langkah, 'ol') + '</div>';
+    h += '<div class="blk trick"><h4>Cek opsi sebelum menghitung</h4>' + daftar(c.cekOpsi) + '</div>';
+    h += '<div class="blk"><h4>Tabel pola: kata kunci di soal → rumus</h4><table class="pola">'
+      + c.pola.map(function(p){ return '<tr><td>' + p.k + '</td><td>' + p.r + '<div class="c">Contoh: ' + p.c + '</div></td></tr>'; }).join('') + '</table></div>';
+    foot = '<button class="btn btn-primary" data-a="kartu" data-id="tiu-cerita" data-b="home">Buka kartu materi Soal Cerita</button>';
+  } else if (id.indexOf("umum-") === 0) {
+    var u = MAT.umum[id.slice(5)];
+    h += '<h2>' + u.judul + '</h2> ' + badge(u.coretan);
+    h += '<div class="blk box"><h4>Yang perlu dipahami</h4>' + daftar(u.inti) + '</div>';
+    h += '<div class="blk trick"><h4>Trik cepat</h4>' + daftar(u.trik) + '</div>';
+    h += '<div class="blk warn"><h4>Jebakan yang sering muncul</h4>' + daftar(u.jebakan) + '</div>';
+  } else {
+    var k = MAT.kartu[id], info = cariMateri(id);
+    if (!k || !info) { h += '<div class="box">Kartu tidak ditemukan.</div>'; }
+    else {
+      h += '<div class="muted small">' + KAT[info.sub].panjang + '</div><h2>' + info.m.nama + '</h2> ' + badge(k.coretan);
+      h += '<div class="blk box"><h4>Inti materi</h4>' + daftar(k.inti) + '</div>';
+      h += '<div class="blk trick"><h4>Trik cepat</h4>' + daftar(k.trik) + '</div>';
+      h += '<div class="blk warn"><h4>Jebakan yang sering muncul</h4>' + daftar(k.jebakan) + '</div>';
+      if (k.kata) h += '<div class="blk"><h4>Kata kunci opsi skor 5</h4><div class="chips">' + k.kata.map(function(x){ return '<span>' + x + '</span>'; }).join('') + '</div></div>';
+      if (k.contoh) h += '<div class="blk ex"><h4>Contoh cara cepat</h4><p style="margin:0 0 6px;font-size:14.5px"><b>Soal:</b> ' + k.contoh.s + '</p>' + daftar(k.contoh.l, 'ol') + '</div>';
+      foot = (st.kembali === "kuis" ? '' : '<button class="btn btn-primary" data-a="latihMateri">Latihan materi ini →</button>')
+        + '<button class="btn" data-a="kartu" data-id="umum-' + info.sub + '" data-b="' + st.kembali + '">Cara umum ' + KAT[info.sub].nama + '</button>'
+        + (id === "tiu-cerita" ? '<button class="btn" data-a="kartu" data-id="cerita" data-b="' + st.kembali + '">Tabel 17 pola soal cerita</button>' : '')
+        + '<button class="btn" data-a="kartu" data-id="coretan" data-b="' + st.kembali + '">Aturan coretan di CAT</button>';
+    }
+  }
+  h += '<div class="stack">' + foot + '<button class="btn" data-a="kembali">← ' + (st.kembali === "kuis" ? 'Kembali ke soal' : st.kembali === "rekap" ? 'Kembali ke rekap' : 'Kembali ke menu') + '</button></div></main>';
   app.innerHTML = h;
 }
 
 function render(){
   if (st.view === "kuis") renderKuis();
   else if (st.view === "rekap") renderRekap();
+  else if (st.view === "kartu") renderKartu();
   else renderHome();
 }
 
@@ -411,6 +509,13 @@ app.addEventListener("click", function(ev){
   var a = b.getAttribute("data-a"), n = parseInt(b.getAttribute("data-n"), 10);
   if (a === "home") { st.view = "home"; render(); window.scrollTo(0, 0); }
   else if (a === "tab") { store.tab = b.getAttribute("data-t"); simpan(); render(); }
+  else if (a === "kartu") { st.kartu = b.getAttribute("data-id"); st.kembali = b.getAttribute("data-b") || "home"; st.view = "kartu"; render(); window.scrollTo(0, 0); }
+  else if (a === "kembali") { st.view = st.kembali; render(); window.scrollTo(0, 0); }
+  else if (a === "latihMateri") {
+    var km = cariMateri(st.kartu), pk = 1;
+    if (km) { var belum = km.m.paket.filter(function(x){ var s = statusPaket(st.kartu, x); return !s || Object.keys(s.jawab).length < 10; }); pk = belum.length ? belum[0] : km.m.paket[0]; }
+    bukaPaket(st.kartu, pk);
+  }
   else if (a === "buka") bukaPaket(b.getAttribute("data-k"), parseInt(b.getAttribute("data-p"), 10));
   else if (a === "pilih") jawab(n);
   else if (a === "hint") { st.hint = !st.hint; render(); }

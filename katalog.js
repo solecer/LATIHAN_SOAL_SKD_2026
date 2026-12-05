@@ -8,32 +8,60 @@ window.LATIHAN_KATALOG = {
     "nama": "Nasionalisme",
     "key": "twk-nasionalisme",
     "paket": [
-     1
+     1,
+     2,
+     3,
+     4,
+     5
     ]
    },
    {
     "id": "integritas",
     "nama": "Integritas",
     "key": "twk-integritas",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "bela-negara",
     "nama": "Bela Negara",
     "key": "twk-bela-negara",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "konsensus",
     "nama": "Empat Konsensus Kebangsaan",
     "key": "twk-konsensus",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "bahasa",
     "nama": "Bahasa Indonesia",
     "key": "twk-bahasa",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    }
   ]
  },
@@ -46,62 +74,120 @@ window.LATIHAN_KATALOG = {
     "nama": "Verbal: Silogisme",
     "key": "tiu-silogisme",
     "paket": [
-     1
+     1,
+     2,
+     3,
+     4,
+     5
     ]
    },
    {
     "id": "induktif",
     "nama": "Verbal: Penalaran Induktif",
     "key": "tiu-induktif",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "analitis",
     "nama": "Verbal: Analitis",
     "key": "tiu-analitis",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "berhitung",
     "nama": "Numerik: Berhitung",
     "key": "tiu-berhitung",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "deret",
     "nama": "Numerik: Deret",
     "key": "tiu-deret",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "kuantitatif",
     "nama": "Numerik: Perbandingan Kuantitatif",
     "key": "tiu-kuantitatif",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "cerita",
     "nama": "Numerik: Soal Cerita",
     "key": "tiu-cerita",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "serial",
     "nama": "Figural: Serial",
     "key": "tiu-serial",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "analogi",
     "nama": "Figural: Analogi",
     "key": "tiu-analogi",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "matriks",
     "nama": "Figural: Penalaran Matriks",
     "key": "tiu-matriks",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    }
   ]
  },
@@ -114,38 +200,72 @@ window.LATIHAN_KATALOG = {
     "nama": "Pelayanan Publik",
     "key": "tkp-pelayanan-publik",
     "paket": [
-     1
+     1,
+     2,
+     3,
+     4,
+     5
     ]
    },
    {
     "id": "jejaring-kerja",
     "nama": "Jejaring Kerja",
     "key": "tkp-jejaring-kerja",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "sosial-budaya",
     "nama": "Sosial Budaya",
     "key": "tkp-sosial-budaya",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "tik",
     "nama": "Teknologi Informasi dan Komunikasi",
     "key": "tkp-tik",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "profesionalisme",
     "nama": "Profesionalisme",
     "key": "tkp-profesionalisme",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "anti-radikalisme",
     "nama": "Anti Radikalisme",
     "key": "tkp-anti-radikalisme",
-    "paket": []
+    "paket": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    }
   ]
  }
