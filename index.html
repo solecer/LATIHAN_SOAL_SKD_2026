@@ -145,6 +145,47 @@
   table.pola td:first-child{font-weight:700;width:34%}
   table.pola .c{color:var(--muted);font-size:12.5px;margin-top:2px}
   .trikbtn{border:1px solid #FACC15;background:var(--ybg);color:var(--yt);border-radius:7px;padding:3px 9px;font-size:12px;font-weight:700}
+  .paket-row{grid-template-columns:repeat(6,1fr)}
+  .pk.tes{background:#EEF2FF;border-color:#A5B4FC} .pk.tes b{color:var(--navy)}
+  .pk.tes.done{background:var(--gbg);border-color:var(--gb)} .pk.tes.prog{background:var(--abg);border-color:var(--ab)}
+  .raporcard{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px dashed #A5B4FC;background:#EEF2FF;border-radius:12px;padding:10px 12px;margin-bottom:10px}
+  .prog-mini{font-weight:800;color:var(--navy);font-size:13px}
+  .resume.tesjalan{border-color:#F59E0B;background:var(--abg)}
+  .login input{display:block;width:100%;border:1px solid var(--border);border-radius:9px;padding:10px 12px;font:inherit;margin:4px 0 10px;background:#fff}
+  .errmsg{background:var(--rbg);color:var(--rt);border:1px solid #FCA5A5;border-radius:8px;padding:8px 10px;font-size:13px}
+  .jam{font-weight:800;font-size:18px;font-variant-numeric:tabular-nums;background:#EFF6FF;color:var(--navy);border:1px solid #BFDBFE;border-radius:9px;padding:4px 10px;flex-shrink:0}
+  .jam.awas{background:var(--abg);color:var(--at);border-color:var(--ab)} .jam.kritis{background:var(--rbg);color:var(--rt);border-color:var(--rb);animation:kedip 1s infinite}
+  @keyframes kedip{50%{opacity:.55}}
+  .no.isi{background:#EFF6FF;border-color:var(--navy);color:var(--navy)}
+  .opt.sel{background:#EFF6FF}
+  .konfirm{margin-top:12px;border-color:var(--ab);background:var(--abg)}
+  .aturan{margin:8px 0 0;padding-left:20px} .aturan li{margin:4px 0;font-size:14px}
+  .hasil{text-align:center} .hasil .lvl{font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--navy)}
+  .hasil .angka{font-size:42px;font-weight:800;line-height:1.1;margin:4px 0} .hasil .angka span{font-size:16px;color:var(--muted)}
+  .hasil.lv1 .angka,.hasil.lv2 .angka{color:var(--rt)} .hasil.lv3 .angka{color:var(--at)} .hasil.lv4 .angka,.hasil.lv5 .angka{color:var(--gt)}
+  .lvbar{display:flex;gap:4px;justify-content:center;margin-top:8px} .lvbar span{width:34px;height:7px;border-radius:9px;background:var(--subtle)} .lvbar span.on{background:var(--navy)}
+  .blk2{border:1px solid var(--border);border-radius:12px;padding:11px 13px;margin-top:12px;background:#fff}
+  .blk2 h4{margin:0 0 6px;font-size:13px} .blk2 ul{margin:0;padding-left:20px} .blk2 li{margin:5px 0;font-size:14px}
+  .blk2.good{border-left:5px solid var(--gb)} .blk2.bad{border-left:5px solid var(--rb)} .blk2.saran{border-left:5px solid var(--navy);background:#F8FAFF}
+  .seg{display:flex;gap:6px;margin-top:12px} .seg .btn{flex:1} .seg.wrap{flex-wrap:wrap}
+  .det{border:1px solid var(--border);border-radius:10px;background:#fff}
+  .det summary{display:flex;align-items:center;gap:10px;padding:8px 10px;cursor:pointer;list-style:none} .det summary::-webkit-details-marker{display:none}
+  .det summary .tx{flex:1;font-size:13px} .dbody{padding:0 12px 12px;display:flex;flex-direction:column;gap:10px}
+  .dbody .opts{margin:4px 0} .dbody .opt{cursor:default}
+  .jebak{background:var(--rbg);color:var(--rt);border-radius:8px;padding:7px 10px;font-size:13px}
+  .tabelr{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+  .rr{display:flex;align-items:center;gap:10px;border:1px solid var(--border);border-radius:10px;padding:8px 10px;background:#fff}
+  .rr .rn{flex:1.4;min-width:0;font-weight:600;font-size:14px} .rr .rb{flex:1;height:9px;background:var(--subtle);border-radius:9px;overflow:hidden}
+  .rr .rb span{display:block;height:100%;background:var(--navy)} .rr .rb span.lv1,.rr .rb span.lv2{background:var(--rb)} .rr .rb span.lv3{background:var(--ab)} .rr .rb span.lv4,.rr .rb span.lv5{background:var(--gb)}
+  .row.saya{border:2px solid var(--navy);background:#EFF6FF}
+  .sel{width:100%;margin-top:8px;border:1px solid var(--border);border-radius:9px;padding:8px;font:inherit;background:#fff}
+  .habis{position:fixed;inset:0;z-index:100;background:rgba(127,29,29,.88);display:flex;align-items:center;justify-content:center;padding:20px}
+  .habis .hb{background:#DC2626;color:#fff;border:4px solid #fff;border-radius:18px;padding:26px 22px;text-align:center;max-width:380px;width:100%;animation:goyang .5s ease-in-out 2}
+  .hb1{font-size:54px;line-height:1} .hb2{font-size:30px;font-weight:900;letter-spacing:.04em;margin:8px 0} .hb3{font-size:14px;margin-bottom:14px}
+  .habis .btn{background:#fff;color:#991B1B;border-color:#fff;font-weight:800;padding:10px 18px}
+  @keyframes goyang{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+  @media (max-width:480px){ .paket-row{gap:4px} .pk b{font-size:12px} .pk span{font-size:10px} }
+  header.top .btn{white-space:nowrap;flex-shrink:0}
   .kbd{font-size:11px;color:var(--muted);text-align:center;margin-top:6px}
   @media (max-width:480px){ .tab{font-size:13px;padding:8px 3px} .tab small{font-size:10px} .grid-no{grid-template-columns:repeat(5,1fr)} .kbd{display:none} }
 </style>
@@ -153,19 +194,117 @@
 <div id="app"></div>
 <script src="katalog.js"></script>
 <script src="materi.js"></script>
+<script src="evaluasi.js"></script>
+<script src="server.js"></script>
 <script>
 (function(){
 "use strict";
 var HURUF = "ABCDE";
 var KAT = window.LATIHAN_KATALOG;
 var MAT = window.LATIHAN_MATERI || null;
-var STORE_KEY = "latihanSKD.v1";
 var app = document.getElementById("app");
 
-/* ---------- penyimpanan progres (aman bila localStorage tidak tersedia) ---------- */
-var store = { sesi: {}, terakhir: null, tab: "twk" };
-try { var raw = localStorage.getItem(STORE_KEY); if (raw) store = Object.assign(store, JSON.parse(raw)); } catch (e) {}
-function simpan(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (e) {} }
+/* ---------- akun, penyimpanan progres, dan sinkron ke Google Sheet ---------- */
+var SERVER = window.LATIHAN_SERVER || "";
+var AKUN_KEY = "latihanSKD.akun", LAMA_KEY = "latihanSKD.v1";
+var akun = null;
+try { akun = JSON.parse(localStorage.getItem(AKUN_KEY) || "null"); } catch (e) {}
+if (!SERVER) akun = { nama: "", token: "", lokal: true };
+function storeKey(){ return akun && akun.nama ? "latihanSKD.v2." + akun.nama : LAMA_KEY; }
+function storeKosong(){ return { sesi: {}, tes: {}, antrian: [], terakhir: null, tab: "twk" }; }
+var store = storeKosong();
+function muatLokal(){
+  store = storeKosong();
+  try { var raw = localStorage.getItem(storeKey()); if (raw) store = Object.assign(store, JSON.parse(raw)); } catch (e) {}
+  if (!store.tes) store.tes = {};
+  if (!store.antrian) store.antrian = [];
+}
+muatLokal();
+var kotor = false, timerKirim = null;
+function simpan(){
+  try { localStorage.setItem(storeKey(), JSON.stringify(store)); } catch (e) {}
+  if (!SERVER || !akun || !akun.token) return;
+  kotor = true; clearTimeout(timerKirim); timerKirim = setTimeout(kirimProgres, 2500);
+}
+function panggil(data){
+  return fetch(SERVER, { method: "POST", body: JSON.stringify(data) }).then(function(r){ return r.json(); });
+}
+function kirimProgres(){
+  if (!kotor || !akun || !akun.token) return;
+  kotor = false;
+  panggil({ aksi: "simpan", nama: akun.nama, token: akun.token, progres: store }).then(function(r){
+    if (!r.ok) { kotor = true; if (r.galat === "sesi") sesiHabis(); }
+  }).catch(function(){ kotor = true; });
+  kirimAntrian();
+}
+var kirimSkorJalan = false;
+function kirimAntrian(){
+  if (kirimSkorJalan || !akun || !akun.token || !store.antrian.length) return;
+  var d = store.antrian[0]; kirimSkorJalan = true;
+  panggil({ aksi: "skor", nama: akun.nama, token: akun.token, data: d }).then(function(r){
+    kirimSkorJalan = false;
+    if (r.ok) { store.antrian = store.antrian.filter(function(x){ return x.id !== d.id; }); try { localStorage.setItem(storeKey(), JSON.stringify(store)); } catch (e) {} kotor = true; kirimAntrian(); }
+  }).catch(function(){ kirimSkorJalan = false; });
+}
+setInterval(function(){ if (kotor || store.antrian.length) kirimProgres(); }, 30000);
+window.addEventListener("online", function(){ kotor = true; kirimProgres(); });
+document.addEventListener("visibilitychange", function(){
+  if (document.visibilityState === "hidden" && kotor && akun && akun.token && navigator.sendBeacon) {
+    try { navigator.sendBeacon(SERVER, JSON.stringify({ aksi: "simpan", nama: akun.nama, token: akun.token, progres: store })); kotor = false; } catch (e) {}
+  }
+});
+function jumlahJawab(s){ return s && s.jawab ? Object.keys(s.jawab).length : 0; }
+function gabung(lokal, server){
+  if (!server) return lokal;
+  var h = Object.assign(storeKosong(), server);
+  h.sesi = Object.assign({}, server.sesi || {}); h.tes = Object.assign({}, server.tes || {});
+  Object.keys(lokal.sesi || {}).forEach(function(id){
+    if (!h.sesi[id] || jumlahJawab(lokal.sesi[id]) > jumlahJawab(h.sesi[id])) h.sesi[id] = lokal.sesi[id];
+  });
+  Object.keys(lokal.tes || {}).forEach(function(k){
+    var a = lokal.tes[k], b = h.tes[k];
+    if (!b) { h.tes[k] = a; return; }
+    var r = Object.assign({}, b);
+    if (!r.resmi && a.resmi) r.resmi = a.resmi;
+    if ((a.percobaan || 0) > (r.percobaan || 0)) { r.percobaan = a.percobaan; r.terakhir = a.terakhir; }
+    if (a.aktif && (!r.aktif || a.aktif.mulai > r.aktif.mulai)) r.aktif = a.aktif;
+    h.tes[k] = r;
+  });
+  h.antrian = (server.antrian || []).concat((lokal.antrian || []).filter(function(x){
+    return !(server.antrian || []).some(function(y){ return y.id === x.id; });
+  }));
+  if (lokal.terakhir && !h.terakhir) h.terakhir = lokal.terakhir;
+  return h;
+}
+function sesiHabis(){
+  try { localStorage.removeItem(AKUN_KEY); } catch (e) {}
+  akun = null; st.view = "login"; st.pesanLogin = "Sesi berakhir. Silakan masuk lagi."; render();
+}
+function masuk(nama, pw){
+  st.loginProses = true; st.pesanLogin = ""; render();
+  panggil({ aksi: "login", nama: nama, pw: pw }).then(function(r){
+    st.loginProses = false;
+    if (!r.ok) { st.pesanLogin = r.galat === "login" ? "Nama atau sandi salah." : "Server menolak: " + r.galat; render(); return; }
+    akun = { nama: r.nama, token: r.token };
+    try { localStorage.setItem(AKUN_KEY, JSON.stringify(akun)); } catch (e) {}
+    muatLokal();
+    var lokal = store;
+    try {
+      var lama = localStorage.getItem(LAMA_KEY);
+      if (lama) { lokal = gabung(JSON.parse(lama), lokal); localStorage.removeItem(LAMA_KEY); }
+    } catch (e) {}
+    store = gabung(lokal, r.progres);
+    if (!store.tes) store.tes = {};
+    simpan(); kotor = true; kirimProgres();
+    periksaTesHabis(); st.view = "home"; render();
+  }).catch(function(){ st.loginProses = false; st.pesanLogin = "Tidak dapat terhubung ke server. Periksa internet lalu coba lagi."; render(); });
+}
+function keluar(){
+  kirimProgres();
+  try { localStorage.removeItem(AKUN_KEY); } catch (e) {}
+  akun = null; store = storeKosong(); st.view = "login"; st.pesanLogin = ""; render();
+}
+
 function sesiId(key, p){ return key + "#" + p; }
 function getSesi(key, p){
   var id = sesiId(key, p);
@@ -214,7 +353,7 @@ function statusPaket(key, p){
 }
 
 /* ---------- state tampilan ---------- */
-var st = { kartu: null, kembali: "home", view: "home", key: null, p: null, sub: null, soal: [], sesi: null, hint: false, grid: false, konfirmReset: false };
+var st = { pesanLogin: "", loginProses: false, keyTes: null, subTes: null, soalTes: null, t0: 0, habis: null, konfirmSelesai: false, raporSub: null, raporSiap: false, dataPeringkat: null, modePeringkat: "total", lihatResmi: true, kartu: null, kembali: "home", view: "home", key: null, p: null, sub: null, soal: [], sesi: null, hint: false, grid: false, konfirmReset: false };
 
 function toast(msg){
   var t = document.createElement("div"); t.className = "toast"; t.textContent = msg;
@@ -223,7 +362,9 @@ function toast(msg){
 
 function header(inQuiz){
   if (!inQuiz) return '<header class="top"><div class="brand"><div class="logo">SKD</div><div style="min-width:0">'
-    + '<div class="t1">Latihan Soal SKD CPNS</div><div class="t2">Tanpa waktu · Kisi-kisi KepmenPANRB 674/2026</div></div></div></header>';
+    + '<div class="t1">Latihan Soal SKD CPNS</div><div class="t2">' + (akun && akun.nama ? 'Masuk sebagai <b style="text-transform:capitalize">' + akun.nama + '</b>' : 'Kisi-kisi KepmenPANRB 674/2026') + '</div></div></div>'
+    + '<div style="display:flex;gap:6px;flex-shrink:0">' + (SERVER ? '<button class="btn" data-a="peringkat" title="Peringkat">🏆</button>' : '')
+    + (akun && akun.nama ? '<button class="btn" data-a="keluar">Keluar</button>' : '') + '</div></header>';
   var info = cariMateri(st.key);
   return '<header class="top"><div class="brand"><button class="btn" data-a="home">← Menu</button><div style="min-width:0">'
     + '<div class="t1">' + KAT[info.sub].nama + ' · ' + info.m.nama + '</div><div class="t2">Paket ' + st.p + ' · progres tersimpan otomatis</div></div></div></header>';
@@ -234,7 +375,7 @@ function renderHome(){
   var tab = (store.tab in KAT || (store.tab === "materi" && MAT)) ? store.tab : "twk";
   var h = header(false) + '<main class="fade">';
   h += '<div class="box"><div style="font-weight:800;font-size:17px">Bank Latihan TWK · TIU · TKP</div>'
-    + '<div class="muted small" style="margin-top:3px">Setiap materi berisi 5 paket × 10 soal HOTS. Setelah menjawab, kunci, pembahasan, dan trik cepat langsung muncul. Jawabanmu tersimpan di browser ini, jadi bisa dilanjutkan kapan saja.</div></div>';
+    + '<div class="muted small" style="margin-top:3px">Setiap materi berisi 5 paket latihan × 10 soal HOTS (kunci dan trik langsung muncul) dan 1 <b>Tes Akhir</b> bertimer berisi 10 soal EXTRA HOTS dengan evaluasi kelebihan dan kekuranganmu. Progres tersimpan otomatis di akunmu.</div></div>';
 
   var t = store.terakhir;
   if (t && cariMateri(t.key)) {
@@ -248,6 +389,11 @@ function renderHome(){
     }
   }
 
+  Object.keys(store.tes || {}).forEach(function(k){
+    var ta = store.tes[k].aktif, ci = cariMateri(k);
+    if (ta && ci && Date.now() < ta.deadline) h += '<div class="resume tesjalan"><div style="min-width:0"><div class="small">⏱️ Tes akhir sedang berjalan</div><div style="font-weight:700">'
+      + KAT[ci.sub].nama + ' · ' + ci.m.nama + '</div><div class="small">Sisa waktu ' + fmtWaktu(sisaDetik(ta)) + '</div></div><button class="btn btn-primary" data-a="tesBuka" data-k="' + k + '">Lanjutkan tes</button></div>';
+  });
   h += '<div class="tabs">';
   for (var sub in KAT) {
     var tot = KAT[sub].materi.reduce(function(a, m){ return a + m.paket.length * 10; }, 0);
@@ -257,6 +403,9 @@ function renderHome(){
   h += '</div>';
   if (tab === "materi") { app.innerHTML = h + hubMateri() + '</main>'; return; }
   h += '<div class="muted small" style="margin:-4px 0 10px">' + KAT[tab].panjang + '</div>';
+  var rp = rapor(tab);
+  h += '<div class="raporcard"><div style="min-width:0"><div style="font-weight:700">📊 Rapor ' + KAT[tab].nama + '</div><div class="small muted">' + rp.selesai + ' dari ' + rp.total + ' tes akhir selesai'
+    + (rp.lengkap ? '' : ' · rapor terbuka setelah semua selesai') + '</div></div>' + (rp.lengkap ? '<button class="btn btn-primary" data-a="rapor" data-s="' + tab + '">Lihat rapor</button>' : '<span class="prog-mini">' + rp.selesai + '/' + rp.total + '</span>') + '</div>';
 
   KAT[tab].materi.forEach(function(m){
     h += '<div class="materi"><h3>' + m.nama + '</h3><div class="paket-row">';
@@ -271,6 +420,10 @@ function renderHome(){
       }
       h += '<button class="pk' + cls + '" data-a="buka" data-k="' + m.key + '" data-p="' + p + '"><b>P' + p + '</b><span>' + lbl + '</span></button>';
     }
+    var ti = store.tes[m.key], tl = "mulai", tc = " tes";
+    if (ti && ti.aktif && Date.now() < ti.aktif.deadline) { tl = "⏱ jalan"; tc += " prog"; }
+    else if (ti && ti.resmi) { tl = ti.resmi.skor + "/50"; tc += " done"; }
+    h += '<button class="pk' + tc + '" data-a="tesBuka" data-k="' + m.key + '"><b>TES</b><span>' + tl + '</span></button>';
     h += '</div></div>';
   });
   h += '<div class="note">Penilaian: TWK & TIU benar +5, salah 0. TKP setiap pilihan bernilai 1–5.</div></main>';
@@ -485,8 +638,398 @@ function renderKartu(){
   app.innerHTML = h;
 }
 
+/* ================= LOGIN ================= */
+function renderLogin(){
+  var h = '<header class="top"><div class="brand"><div class="logo">SKD</div><div style="min-width:0"><div class="t1">Latihan Soal SKD CPNS</div>'
+    + '<div class="t2">Masuk untuk menyimpan progres dan ikut peringkat</div></div></div></header><main class="fade">'
+    + '<div class="box login"><div style="font-weight:800;font-size:17px;margin-bottom:10px">Masuk</div>'
+    + '<label class="small muted" for="inNama">Nama</label><input id="inNama" autocomplete="username" autocapitalize="none" placeholder="contoh: adha">'
+    + '<label class="small muted" for="inPw">Sandi</label><input id="inPw" type="password" autocomplete="current-password">'
+    + (st.pesanLogin ? '<div class="errmsg">' + st.pesanLogin + '</div>' : '')
+    + '<button class="btn btn-primary" data-a="masuk" style="width:100%;margin-top:12px;padding:11px"' + (st.loginProses ? ' disabled' : '') + '>'
+    + (st.loginProses ? 'Memeriksa…' : 'Masuk') + '</button>'
+    + '<div class="small muted" style="margin-top:10px">Progres latihan dan tes tersimpan di akunmu, jadi bisa dilanjutkan dari HP atau laptop mana pun.</div></div></main>';
+  app.innerHTML = h;
+  var a = document.getElementById("inNama"), b = document.getElementById("inPw");
+  if (a && !st.loginProses) a.focus();
+  [a, b].forEach(function(el){ if (el) el.addEventListener("keydown", function(e){ if (e.key === "Enter") app.querySelector('[data-a="masuk"]').click(); }); });
+}
+
+/* ================= TES AKHIR (P6) ================= */
+var DURASI = { twk: 600, tiu: 900, tkp: 480 };
+var LEVEL = ["Perlu Belajar Ulang", "Dasar", "Cukup", "Kuat", "Master"];
+var JB = window.LATIHAN_JEBAKAN || { twk: {}, tiu: {}, tkp: {} };
+var detikTimer = null;
+
+function muatTes(key){
+  return new Promise(function(res, rej){
+    if (window.LATIHAN_TES && window.LATIHAN_TES[key]) return res(window.LATIHAN_TES[key]);
+    var s = document.createElement("script"); s.src = "tes-" + key + ".js";
+    s.onload = function(){ (window.LATIHAN_TES && window.LATIHAN_TES[key]) ? res(window.LATIHAN_TES[key]) : rej(); };
+    s.onerror = rej; document.head.appendChild(s);
+  });
+}
+function tesInfo(key){ if (!store.tes[key]) store.tes[key] = { percobaan: 0 }; return store.tes[key]; }
+function fmtWaktu(dt){ dt = Math.max(0, Math.round(dt)); var m = Math.floor(dt / 60), s = dt % 60; return (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s; }
+function sisaDetik(a){ return (a.deadline - Date.now()) / 1000; }
+
+function periksaTesHabis(){
+  Object.keys(store.tes || {}).forEach(function(k){
+    var t = store.tes[k];
+    if (t.aktif && Date.now() >= t.aktif.deadline) {
+      var p = st.soalTes && st.keyTes === k ? Promise.resolve(st.soalTes) : muatTes(k);
+      p.then(function(soal){
+        akhiriTes(k, soal, true);
+        var ci = cariMateri(k); if (!ci) return;
+        st.keyTes = k; st.subTes = ci.sub; st.soalTes = soal; st.habis = k; st.lihatResmi = store.tes[k].percobaan === 1;
+        st.view = "tesHasil"; render(); window.scrollTo(0, 0);
+        muatBank(k).catch(function(){});
+      }).catch(function(){});
+    }
+  });
+}
+
+function bukaTesIntro(key){
+  var info = cariMateri(key); if (!info) return;
+  muatBank(key).catch(function(){});
+  muatTes(key).then(function(soal){
+    st.keyTes = key; st.subTes = info.sub; st.soalTes = soal;
+    var t = tesInfo(key);
+    if (t.aktif) { if (Date.now() >= t.aktif.deadline) { akhiriTes(key, soal, true); st.habis = key; st.view = "tesHasil"; } else st.view = "tes"; }
+    else st.view = "tesIntro";
+    st.konfirmSelesai = false; render(); window.scrollTo(0, 0);
+  }).catch(function(){ toast("Gagal memuat tes. Periksa koneksi lalu coba lagi."); });
+}
+
+function mulaiTes(){
+  var t = tesInfo(st.keyTes), now = Date.now();
+  t.aktif = { mulai: now, deadline: now + DURASI[st.subTes] * 1000, jawab: {}, tanda: [], cur: 0, waktu: {} };
+  simpan(); st.view = "tes"; st.t0 = now; render(); window.scrollTo(0, 0);
+}
+
+function catatWaktu(){
+  var t = store.tes[st.keyTes]; if (!t || !t.aktif || !st.t0) return;
+  var a = t.aktif, i = a.cur, d = (Date.now() - st.t0) / 1000;
+  if (d > 0 && d < 3600) a.waktu[i] = (a.waktu[i] || 0) + d;
+  st.t0 = Date.now();
+}
+
+function nilaiTes(soal, jawab){
+  var tkp = !!soal[0].skor, benar = 0, skor = 0;
+  soal.forEach(function(q, i){
+    var p = jawab[i]; if (p === undefined) return;
+    if (tkp) { skor += q.skor[p]; if (q.skor[p] === 5) benar++; }
+    else if (p === HURUF.indexOf(q.kunci)) { benar++; skor += 5; }
+  });
+  return { skor: skor, benar: benar };
+}
+
+function akhiriTes(key, soal, habis){
+  var t = store.tes[key]; if (!t || !t.aktif) return;
+  if (st.keyTes === key && !habis) catatWaktu();
+  var a = t.aktif, n = nilaiTes(soal, a.jawab), info = cariMateri(key);
+  var durasi = Math.min(DURASI[info.sub], Math.round((Math.min(Date.now(), a.deadline) - a.mulai) / 1000));
+  var hasil = { skor: n.skor, benar: n.benar, jawab: a.jawab, tanda: a.tanda, waktu: a.waktu, durasi: durasi, habis: !!habis, selesai: Date.now(), ke: (t.percobaan || 0) + 1 };
+  t.percobaan = hasil.ke; t.terakhir = hasil; t.aktif = null;
+  if (!t.resmi) {
+    t.resmi = hasil;
+    store.antrian.push({ id: key + "-" + hasil.selesai, key: key, subtes: info.sub, nilai: n.skor, maks: 50, benar: n.benar, durasi: durasi,
+      detail: { jawab: a.jawab, waktu: a.waktu, habis: !!habis } });
+  }
+  simpan(); kotor = true; kirimProgres();
+}
+
+function renderTesIntro(){
+  var info = cariMateri(st.keyTes), t = tesInfo(st.keyTes), menit = DURASI[info.sub] / 60;
+  var h = '<header class="top"><div class="brand"><button class="btn" data-a="home">← Menu</button><div style="min-width:0"><div class="t1">Tes Akhir · '
+    + info.m.nama + '</div><div class="t2">' + KAT[info.sub].nama + ' · 10 soal EXTRA HOTS</div></div></div></header><main class="fade">';
+  h += '<div class="box"><div style="font-weight:800;font-size:17px">Tes Akhir (P6) ' + info.m.nama + '</div><ul class="aturan">'
+    + '<li><b>10 soal</b>, waktu <b>' + menit + ' menit</b> (' + (DURASI[info.sub] / 10) + ' detik per soal, ala CAT).</li>'
+    + '<li>Timer <b>tetap berjalan</b> walau web ditutup. Jawaban tersimpan otomatis.</li>'
+    + '<li>Kunci dan pembahasan baru muncul setelah tes selesai.</li>'
+    + '<li>Jawaban boleh diganti selama waktu masih ada. Soal kosong dihitung salah.</li>'
+    + '<li>Hasil <b>percobaan pertama</b> menjadi nilai resmi untuk rapor dan peringkat.</li></ul></div>';
+  if (t.resmi) {
+    h += '<div class="box" style="margin-top:12px"><div class="small muted">Nilai resmi</div><div style="font-weight:800;font-size:20px">' + t.resmi.skor + '/50 · ' + LEVEL[levelDari(info.sub, t.resmi) - 1] + '</div>'
+      + '<div class="small muted">Sudah dikerjakan ' + t.percobaan + ' kali.</div></div>';
+    h += '<div class="stack"><button class="btn btn-primary" data-a="lihatHasil">Lihat hasil & evaluasi</button>'
+      + '<button class="btn" data-a="mulaiTes">Ulangi tes (latihan, tidak mengubah nilai resmi)</button>';
+  } else {
+    h += '<div class="stack"><button class="btn btn-primary" data-a="mulaiTes">Mulai tes sekarang</button>';
+  }
+  h += '<button class="btn" data-a="kartu" data-id="' + st.keyTes + '" data-b="tesIntro">📘 Baca kartu trik dulu</button></div></main>';
+  app.innerHTML = h;
+}
+
+function renderTes(){
+  var t = store.tes[st.keyTes], a = t.aktif, soal = st.soalTes, i = a.cur, q = soal[i], info = cariMateri(st.keyTes);
+  if (!st.t0) st.t0 = Date.now();
+  var dijawab = Object.keys(a.jawab).length;
+  var h = '<header class="top"><div class="brand" style="min-width:0"><button class="btn" data-a="home">← Menu</button><div style="min-width:0"><div class="t1">Tes Akhir · ' + info.m.nama + '</div>'
+    + '<div class="t2">' + dijawab + '/10 terjawab</div></div></div><div id="jam" class="jam">' + fmtWaktu(sisaDetik(a)) + '</div></header><main class="fade">';
+  h += '<div class="grid-no">';
+  soal.forEach(function(qq, j){
+    h += '<button class="no' + (a.jawab[j] !== undefined ? ' isi' : '') + (j === i ? ' cur' : '') + '" data-a="keTes" data-n="' + j + '">' + (j + 1)
+      + (a.tanda.indexOf(j) >= 0 ? '<span class="star">★</span>' : '') + '</button>';
+  });
+  h += '</div>';
+  h += '<div class="box"><div class="qhead"><span class="qlabel">Soal ' + (i + 1) + ' dari 10</span><button class="mark' + (a.tanda.indexOf(i) >= 0 ? ' on' : '')
+    + '" data-a="tandaTes">' + (a.tanda.indexOf(i) >= 0 ? '★ Ragu' : '☆ Ragu-ragu') + '</button></div>'
+    + '<div class="qtext">' + q.soal + '</div>' + (q.gambar ? '<div class="fig">' + q.gambar + '</div>' : '') + '</div>';
+  var img = !!q.opsiGambar;
+  h += '<div class="opts' + (img ? ' img' : '') + '">';
+  q.opsi.forEach(function(o, j){
+    var isi = img ? '<div>' + q.opsiGambar[j] + '</div>' : '<span class="txt">' + o + '</span>';
+    h += '<button class="opt' + (a.jawab[i] === j ? ' pick sel' : '') + '" data-a="pilihTes" data-n="' + j + '"><span class="L">' + HURUF[j] + '</span>' + isi + '</button>';
+  });
+  h += '</div>';
+  if (st.konfirmSelesai) {
+    var kosong = 10 - dijawab;
+    h += '<div class="box konfirm"><b>Selesaikan tes sekarang?</b><div class="small">' + (kosong ? kosong + ' soal masih kosong dan akan dihitung salah. ' : 'Semua soal sudah terjawab. ')
+      + 'Sisa waktu ' + fmtWaktu(sisaDetik(a)) + '.</div><div style="display:flex;gap:8px;margin-top:8px"><button class="btn btn-primary" data-a="selesaiTes">Ya, selesai</button>'
+      + '<button class="btn" data-a="batalSelesai">Kembali mengerjakan</button></div></div>';
+  }
+  h += '</main><footer class="nav"><button class="btn" data-a="prevTes"' + (i === 0 ? ' disabled style="opacity:.5"' : '') + '>Kembali</button>'
+    + (i === 9 ? '<button class="btn btn-primary" data-a="konfirmSelesai">Selesai</button>' : '<button class="btn btn-primary" data-a="nextTes">Berikutnya</button>')
+    + '</footer>';
+  app.innerHTML = h;
+  mulaiDetik();
+}
+
+function mulaiDetik(){
+  clearInterval(detikTimer);
+  detikTimer = setInterval(function(){
+    var t = store.tes[st.keyTes];
+    if (st.view !== "tes" || !t || !t.aktif) { clearInterval(detikTimer); return; }
+    var s = sisaDetik(t.aktif), el = document.getElementById("jam");
+    if (el) { el.textContent = fmtWaktu(s); el.className = "jam" + (s <= 60 ? " kritis" : s <= 180 ? " awas" : ""); }
+    if (s <= 0) { clearInterval(detikTimer); catatWaktu(); akhiriTes(st.keyTes, st.soalTes, true); st.habis = st.keyTes; st.view = "tesHasil"; render(); window.scrollTo(0, 0); }
+  }, 1000);
+}
+
+function pindahTes(n){
+  var a = store.tes[st.keyTes].aktif; if (n < 0 || n > 9) return;
+  catatWaktu(); a.cur = n; st.konfirmSelesai = false; simpan(); render(); window.scrollTo(0, 0);
+}
+
+/* ---------- evaluasi ---------- */
+function levelDari(sub, h){
+  if (sub === "tkp") { var r = h.skor / 10; return r >= 4.6 ? 5 : r >= 4.2 ? 4 : r >= 3.7 ? 3 : r >= 3.2 ? 2 : 1; }
+  var p = h.benar * 10; return p >= 90 ? 5 : p >= 75 ? 4 : p >= 60 ? 3 : p >= 40 ? 2 : 1;
+}
+function analisis(soal, h, sub){
+  var tkp = sub === "tkp", jatah = DURASI[sub] / 10;
+  var subBenar = {}, subSalah = {}, jeb = {}, cepatSalah = [], lamaSalah = [], lamaBenar = [], cepatBenar = [], raguB = 0, raguS = 0;
+  soal.forEach(function(q, i){
+    var p = h.jawab[i], ok = p !== undefined && (tkp ? q.skor[p] >= 4 : p === HURUF.indexOf(q.kunci));
+    var w = (h.waktu && h.waktu[i]) || 0;
+    (ok ? subBenar : subSalah)[q.sub] = ((ok ? subBenar : subSalah)[q.sub] || 0) + 1;
+    if (p !== undefined && !ok || (tkp && p !== undefined && q.skor[p] < 5)) { var c = q.jebakan[p]; if (c) jeb[c] = (jeb[c] || 0) + 1; }
+    if (p === undefined) return;
+    if (!ok && w < jatah * 0.5) cepatSalah.push(i + 1);
+    else if (!ok && w > jatah) lamaSalah.push(i + 1);
+    else if (ok && w > jatah * 1.3) lamaBenar.push(i + 1);
+    else if (ok && w <= jatah * 0.7) cepatBenar.push(i + 1);
+    if ((h.tanda || []).indexOf(i) >= 0) { if (ok) raguB++; else raguS++; }
+  });
+  var jebUrut = Object.keys(jeb).sort(function(x, y){ return jeb[y] - jeb[x]; });
+  return { subBenar: subBenar, subSalah: subSalah, jeb: jeb, jebUrut: jebUrut, cepatSalah: cepatSalah, lamaSalah: lamaSalah, lamaBenar: lamaBenar, cepatBenar: cepatBenar, raguB: raguB, raguS: raguS, jatah: jatah };
+}
+function akurasiLatihan(key){
+  var b = 0, n = 0, tkp = key.indexOf("tkp-") === 0;
+  for (var p = 1; p <= 5; p++) {
+    var s = store.sesi[sesiId(key, p)]; if (!s) continue;
+    var bank = window.LATIHAN_BANK && window.LATIHAN_BANK[key];
+    if (!bank) continue;
+    Object.keys(s.jawab).forEach(function(i){ var q = bank[String(p)][i]; if (!q) return; n++; b += tkp ? q.skor[s.jawab[i]] : (s.jawab[i] === HURUF.indexOf(q.kunci) ? 1 : 0); });
+  }
+  if (!n) return null;
+  return tkp ? { teks: "rata-rata skor " + (b / n).toFixed(2), nilai: b / n / 5 } : { teks: Math.round(b / n * 100) + "% benar", nilai: b / n };
+}
+function paketTerlemah(key){
+  var bank = window.LATIHAN_BANK && window.LATIHAN_BANK[key], info = cariMateri(key), terburuk = null, nil = 2;
+  for (var p = 1; p <= 5; p++) {
+    var s = store.sesi[sesiId(key, p)];
+    if (!s || !Object.keys(s.jawab).length) return p;
+    if (!bank) continue;
+    var r = rekapSesi(bank[String(p)], s), v = info.sub === "tkp" ? r.skor / 50 : r.benar / 10;
+    if (v < nil) { nil = v; terburuk = p; }
+  }
+  return terburuk || 1;
+}
+
+function renderTesHasil(){
+  var key = st.keyTes, info = cariMateri(key), sub = info.sub, t = store.tes[key], soal = st.soalTes, tkp = sub === "tkp";
+  var h0 = st.lihatResmi === false ? t.terakhir : (t.resmi || t.terakhir);
+  if (!h0) { st.view = "home"; render(); return; }
+  var A = analisis(soal, h0, sub), lv = levelDari(sub, h0);
+  var h = '<header class="top"><div class="brand"><button class="btn" data-a="home">← Menu</button><div style="min-width:0"><div class="t1">Hasil Tes Akhir · ' + info.m.nama
+    + '</div><div class="t2">' + (h0 === t.resmi ? 'Nilai resmi (percobaan pertama)' : 'Percobaan ke-' + h0.ke + ' (latihan)') + '</div></div></div></header><main class="fade">';
+  h += '<div class="box hasil lv' + lv + '"><div class="lvl">Level ' + lv + ' · ' + LEVEL[lv - 1] + '</div>'
+    + '<div class="angka">' + h0.skor + '<span>/50</span></div><div class="small">' + (tkp ? 'Rata-rata ' + (h0.skor / 10).toFixed(1) + ' per soal · ' + h0.benar + ' pilihan skor 5'
+    : h0.benar + ' benar dari 10') + ' · waktu ' + fmtWaktu(h0.durasi) + (h0.habis ? ' (waktu habis)' : '') + '</div>'
+    + '<div class="lvbar">' + [1, 2, 3, 4, 5].map(function(x){ return '<span class="' + (x <= lv ? 'on' : '') + '"></span>'; }).join('') + '</div></div>';
+  if (t.resmi && t.terakhir && t.terakhir !== t.resmi && t.terakhir.selesai !== t.resmi.selesai)
+    h += '<div class="seg"><button class="btn' + (st.lihatResmi !== false ? ' btn-primary' : '') + '" data-a="lihatResmi">Nilai resmi</button><button class="btn' + (st.lihatResmi === false ? ' btn-primary' : '') + '" data-a="lihatTerakhir">Percobaan terakhir</button></div>';
+
+  var kuat = Object.keys(A.subBenar).filter(function(s){ return !A.subSalah[s]; });
+  var lemah = Object.keys(A.subSalah).sort(function(x, y){ return A.subSalah[y] - A.subSalah[x]; });
+  h += '<div class="blk2 good"><h4>💪 Kelebihanmu</h4><ul>';
+  if (kuat.length) h += '<li>Kamu menguasai: <b>' + kuat.join('</b>, <b>') + '</b>.</li>';
+  if (A.cepatBenar.length) h += '<li>Cepat dan tepat di soal nomor ' + A.cepatBenar.join(', ') + '. Pertahankan caranya.</li>';
+  if (A.raguB) h += '<li>' + A.raguB + ' soal yang kamu tandai ragu ternyata benar: instingmu sudah cukup baik, jangan terlalu lama ragu.</li>';
+  if (!kuat.length && !A.cepatBenar.length && !A.raguB) h += '<li>Belum ada sub-topik yang dikuasai penuh. Mulai dari kartu trik di bawah.</li>';
+  h += '</ul></div>';
+
+  h += '<div class="blk2 bad"><h4>🎯 Kekuranganmu</h4><ul>';
+  if (lemah.length) h += '<li>Perlu belajar lagi: ' + lemah.map(function(s){ return '<b>' + s + '</b> (' + A.subSalah[s] + ' ' + (tkp ? 'belum skor 4–5' : 'salah') + ')'; }).join(', ') + '.</li>';
+  A.jebUrut.slice(0, 3).forEach(function(c){
+    var d = JB[sub][c]; if (!d) return;
+    h += '<li><b>Sering terkecoh: ' + d[0] + '</b> (' + A.jeb[c] + ' kali). ' + d[1] + '</li>';
+  });
+  if (A.raguS) h += '<li>' + A.raguS + ' soal yang kamu tandai ragu memang salah. Untuk soal ragu, pakai teknik coret opsi yang pasti salah dulu.</li>';
+  if (!lemah.length && !A.jebUrut.length) h += '<li>Tidak ada kesalahan berarti. Luar biasa!</li>';
+  h += '</ul></div>';
+
+  h += '<div class="blk2"><h4>⏱️ Analisis waktu (jatah ' + A.jatah + ' detik per soal)</h4><ul>';
+  if (A.cepatSalah.length) h += '<li>Cepat tetapi salah: nomor ' + A.cepatSalah.join(', ') + '. Kemungkinan terburu-buru atau terkecoh. Baca ulang kalimat tanya sebelum memilih.</li>';
+  if (A.lamaSalah.length) h += '<li>Lama dan salah: nomor ' + A.lamaSalah.join(', ') + '. Konsepnya belum dikuasai; pelajari pembahasan dan kartu trik.</li>';
+  if (A.lamaBenar.length) h += '<li>Benar tetapi lama: nomor ' + A.lamaBenar.join(', ') + '. Sudah paham, tinggal latih trik cepat agar hemat waktu.</li>';
+  if (!A.cepatSalah.length && !A.lamaSalah.length && !A.lamaBenar.length) h += '<li>Pembagian waktumu sudah seimbang.</li>';
+  var kosong = 10 - Object.keys(h0.jawab).length;
+  if (kosong) h += '<li>' + kosong + ' soal kosong. Di CAT, soal kosong sama nilainya dengan salah, jadi selalu isi jawaban terbaik sebelum waktu habis.</li>';
+  h += '</ul></div>';
+
+  var pk = paketTerlemah(key), lat = akurasiLatihan(key);
+  h += '<div class="blk2 saran"><h4>🧭 Saran evaluasi</h4><ul>'
+    + '<li>Baca kartu <b>trik ' + info.m.nama + '</b>, fokus pada bagian jebakan.</li>'
+    + '<li>Kerjakan ulang <b>Paket ' + pk + '</b> latihan materi ini' + (lat ? ' (akurasi latihanmu saat ini ' + lat.teks + ')' : '') + '.</li>'
+    + (A.jebUrut[0] && JB[sub][A.jebUrut[0]] ? '<li>Saat latihan, sebelum memilih jawaban, tanyakan: "Apakah aku sedang ' + JB[sub][A.jebUrut[0]][0].toLowerCase() + '?"</li>' : '')
+    + (lv >= 4 ? '<li>Nilaimu sudah tinggi. Lanjutkan ke tes akhir materi lain.</li>' : '<li>Ulangi tes ini setelah latihan untuk melihat perkembanganmu (nilai resmi tetap percobaan pertama).</li>')
+    + '</ul><div class="stack"><button class="btn btn-primary" data-a="kartu" data-id="' + key + '" data-b="tesHasil">📘 Buka kartu trik</button>'
+    + '<button class="btn" data-a="buka" data-k="' + key + '" data-p="' + pk + '">Latihan Paket ' + pk + '</button></div></div>';
+
+  h += '<div style="font-weight:700;margin-top:18px">Pembahasan per soal</div><div class="list">';
+  soal.forEach(function(q, i){
+    var p = h0.jawab[i], ki = tkp ? q.skor.indexOf(5) : HURUF.indexOf(q.kunci), ok = p !== undefined && (tkp ? q.skor[p] === 5 : p === ki);
+    var lab = p === undefined ? '<span class="pill n">kosong</span>' : tkp ? '<span class="sk s' + q.skor[p] + '" style="color:#fff;border-radius:6px;padding:1px 7px;font-weight:800;font-size:12px">' + q.skor[p] + '</span>'
+      : ok ? '<span class="pill g">✓</span>' : '<span class="pill r">×</span>';
+    h += '<details class="det"><summary><b>' + (i + 1) + '</b><span class="tx">' + q.sub + '</span>' + lab + '</summary><div class="dbody">'
+      + '<div class="qtext" style="font-size:14.5px">' + q.soal + '</div>' + (q.gambar ? '<div class="fig">' + q.gambar + '</div>' : '') + '<div class="opts' + (q.opsiGambar ? ' img' : '') + '">';
+    q.opsi.forEach(function(o, j){
+      var cls = j === ki ? ' ok' : j === p ? ' bad' : ' dim', tag = tkp ? '<span class="tag"><span class="sk s' + q.skor[j] + '">' + q.skor[j] + '</span></span>' : j === ki ? '<span class="tag">✓ Kunci</span>' : j === p ? '<span class="tag">× Jawabanmu</span>' : '';
+      if (tkp) cls = j === p ? ' pick' : '';
+      h += '<div class="opt' + cls + '"><span class="L">' + HURUF[j] + '</span>' + (q.opsiGambar ? '<div>' + q.opsiGambar[j] + '</div>' : '<span class="txt">' + o + '</span>') + tag + '</div>';
+    });
+    h += '</div>';
+    if (p !== undefined && !ok && q.jebakan[p] && JB[sub][q.jebakan[p]]) h += '<div class="jebak">Kamu terkecoh: <b>' + JB[sub][q.jebakan[p]][0] + '</b></div>';
+    if (tkp) h += '<div class="sec"><h4>Alasan skor</h4><p>' + [5, 4, 3, 2, 1].map(function(s){ var j = q.skor.indexOf(s); return '<b>' + s + ' (' + HURUF[j] + ')</b> ' + q.alasan[j].replace(/^Skor \d\.\s*/, ""); }).join('<br>') + '</p></div>';
+    else h += '<div class="sec"><h4>Pembahasan</h4><p>' + q.pembahasan + '</p></div>';
+    h += '<div class="trick"><h4>Trik cepat</h4><p>' + q.trik + '</p></div><div class="small muted">Waktumu: ' + Math.round((h0.waktu && h0.waktu[i]) || 0) + ' detik</div></div></details>';
+  });
+  h += '</div><div class="stack">';
+  var r = rapor(sub);
+  if (r.lengkap) h += '<button class="btn btn-primary" data-a="rapor" data-s="' + sub + '">📊 Lihat Rapor ' + KAT[sub].nama + '</button>';
+  else h += '<div class="note">Rapor ' + KAT[sub].nama + ' terbuka setelah semua tes akhir ' + KAT[sub].nama + ' selesai (' + r.selesai + '/' + r.total + ').</div>';
+  h += '<button class="btn" data-a="mulaiTesUlang">Ulangi tes (latihan)</button><button class="btn" data-a="home">Kembali ke menu</button></div></main>';
+  if (st.habis === key) h += '<div class="habis" data-a="tutupHabis"><div class="hb"><div class="hb1">⏰</div><div class="hb2">WAKTU HABIS!</div><div class="hb3">Jawaban yang sudah terisi otomatis dinilai. Soal yang kosong dihitung salah.</div><button class="btn" data-a="tutupHabis">Lihat hasil</button></div></div>';
+  app.innerHTML = h;
+}
+
+/* ---------- rapor subtes ---------- */
+var PROYEKSI = { twk: { soal: 30, ambang: 65, maks: 150 }, tiu: { soal: 35, ambang: 80, maks: 175 }, tkp: { soal: 45, ambang: 166, maks: 225 } };
+function rapor(sub){
+  var ms = KAT[sub].materi, sel = ms.filter(function(m){ return store.tes[m.key] && store.tes[m.key].resmi; });
+  return { total: ms.length, selesai: sel.length, lengkap: sel.length === ms.length };
+}
+function renderRapor(){
+  var sub = st.raporSub, P = PROYEKSI[sub], tkp = sub === "tkp", baris = [], totSkor = 0, totBenar = 0, jeb = {};
+  var perlu = KAT[sub].materi.map(function(m){ return muatTes(m.key).then(function(s){ return muatBank(m.key).catch(function(){}).then(function(){ return s; }); }); });
+  if (!st.raporSiap) { Promise.all(perlu).then(function(){ st.raporSiap = true; render(); }).catch(function(){ toast("Gagal memuat data rapor."); }); app.innerHTML = '<main><div class="box">Menyusun rapor…</div></main>'; return; }
+  KAT[sub].materi.forEach(function(m){
+    var t = store.tes[m.key], hs = t && t.resmi; if (!hs) return;
+    var soal = window.LATIHAN_TES[m.key], A = analisis(soal, hs, sub);
+    Object.keys(A.jeb).forEach(function(c){ jeb[c] = (jeb[c] || 0) + A.jeb[c]; });
+    totSkor += hs.skor; totBenar += hs.benar;
+    baris.push({ m: m, h: hs, lv: levelDari(sub, hs), lat: akurasiLatihan(m.key), A: A });
+  });
+  var n = baris.length, pct = tkp ? totSkor / (n * 50) : totBenar / (n * 10);
+  var proy = Math.round(tkp ? (totSkor / (n * 10)) * P.soal : pct * P.soal * 5);
+  var urut = baris.slice().sort(function(a, b){ return b.h.skor - a.h.skor; });
+  var h = '<header class="top"><div class="brand"><button class="btn" data-a="home">← Menu</button><div style="min-width:0"><div class="t1">Rapor ' + KAT[sub].nama
+    + '</div><div class="t2">Berdasarkan nilai resmi tes akhir semua materi</div></div></div></header><main class="fade">';
+  h += '<div class="box hasil"><div class="lvl">Perkiraan nilai ' + KAT[sub].nama + ' di SKD</div><div class="angka">' + proy + '<span>/' + P.maks + '</span></div>'
+    + '<div class="small">Ambang batas ' + P.ambang + ' · ' + (proy >= P.ambang ? '<b style="color:var(--gt)">di atas ambang</b>' : '<b style="color:var(--rt)">masih di bawah ambang</b>')
+    + '</div><div class="small muted" style="margin-top:4px">Perkiraan dari soal EXTRA HOTS, jadi nilai SKD sungguhan biasanya sedikit lebih tinggi.</div></div>';
+  h += '<div style="font-weight:700;margin-top:16px">Nilai per materi</div><div class="tabelr">';
+  baris.forEach(function(b){
+    var w = Math.round(b.h.skor / 50 * 100);
+    h += '<div class="rr"><div class="rn">' + b.m.nama + '<div class="small muted">Level ' + b.lv + ' · ' + LEVEL[b.lv - 1] + (b.lat ? ' · latihan ' + b.lat.teks : '') + '</div></div>'
+      + '<div class="rb"><span style="width:' + w + '%" class="lv' + b.lv + '"></span></div><b>' + b.h.skor + '</b></div>';
+  });
+  h += '</div>';
+  var terbaik = urut[0], terlemah = urut[urut.length - 1];
+  h += '<div class="blk2 good"><h4>💪 Kekuatan</h4><ul><li>Materi terkuat: <b>' + terbaik.m.nama + '</b> (' + terbaik.h.skor + '/50).</li>'
+    + urut.filter(function(b){ return b.lv >= 4; }).slice(0, 3).map(function(b){ return '<li>' + b.m.nama + ' sudah di level ' + LEVEL[b.lv - 1] + '.</li>'; }).join('') + '</ul></div>';
+  h += '<div class="blk2 bad"><h4>🎯 Prioritas belajar</h4><ul><li>Materi terlemah: <b>' + terlemah.m.nama + '</b> (' + terlemah.h.skor + '/50). Mulai dari sini.</li>';
+  baris.forEach(function(b){ if (b.lat && b.lat.nilai - b.h.skor / 50 >= 0.2) h += '<li>' + b.m.nama + ': nilai latihan jauh lebih tinggi daripada tes akhir. Kemungkinan kamu masih bergantung pada petunjuk atau kurang cepat saat dibatasi waktu.</li>'; });
+  Object.keys(jeb).sort(function(x, y){ return jeb[y] - jeb[x]; }).slice(0, 3).forEach(function(c){
+    if (JB[sub][c]) h += '<li><b>' + JB[sub][c][0] + '</b> (' + jeb[c] + ' kali di semua tes). ' + JB[sub][c][1] + '</li>';
+  });
+  h += '</ul></div><div class="stack"><button class="btn btn-primary" data-a="kartu" data-id="' + terlemah.m.key + '" data-b="rapor">📘 Kartu trik ' + terlemah.m.nama + '</button>'
+    + '<button class="btn" data-a="peringkat">🏆 Lihat peringkat</button><button class="btn" data-a="home">Kembali ke menu</button></div></main>';
+  app.innerHTML = h;
+}
+
+/* ---------- peringkat ---------- */
+function renderPeringkat(){
+  var h = '<header class="top"><div class="brand"><button class="btn" data-a="home">← Menu</button><div style="min-width:0"><div class="t1">🏆 Peringkat</div>'
+    + '<div class="t2">Dari nilai resmi tes akhir (percobaan pertama)</div></div></div></header><main class="fade">';
+  if (!SERVER) { app.innerHTML = h + '<div class="box">Peringkat memerlukan server.</div></main>'; return; }
+  if (!st.dataPeringkat) {
+    app.innerHTML = h + '<div class="box">Memuat peringkat…</div></main>';
+    panggil({ aksi: "peringkat" }).then(function(r){ st.dataPeringkat = r.ok ? r.data : []; render(); })
+      .catch(function(){ st.dataPeringkat = null; app.innerHTML = h + '<div class="box">Gagal memuat peringkat. Periksa internet lalu coba lagi.</div><div class="stack"><button class="btn" data-a="peringkat">Coba lagi</button></div></main>'; });
+    return;
+  }
+  var mode = st.modePeringkat || "total", data = st.dataPeringkat, orang = {};
+  data.forEach(function(d){
+    var cocok = mode === "total" || mode === d.subtes || mode === d.key; if (!cocok) return;
+    var o = orang[d.nama] || (orang[d.nama] = { nama: d.nama, nilai: 0, tes: 0, durasi: 0 });
+    o.nilai += Number(d.nilai); o.tes++; o.durasi += Number(d.durasi);
+  });
+  var list = Object.keys(orang).map(function(k){ return orang[k]; }).sort(function(a, b){ return b.nilai - a.nilai || b.tes - a.tes || a.durasi - b.durasi; });
+  h += '<div class="seg wrap">' + [["total", "Total"], ["twk", "TWK"], ["tiu", "TIU"], ["tkp", "TKP"]].map(function(x){
+    return '<button class="btn' + (mode === x[0] ? ' btn-primary' : '') + '" data-a="modePeringkat" data-m="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>';
+  h += '<select id="pilihMateri" class="sel"><option value="">— per materi —</option>';
+  for (var s in KAT) KAT[s].materi.forEach(function(m){ h += '<option value="' + m.key + '"' + (mode === m.key ? ' selected' : '') + '>' + KAT[s].nama + ' · ' + m.nama + '</option>'; });
+  h += '</select>';
+  if (!list.length) h += '<div class="box" style="margin-top:10px">Belum ada nilai resmi untuk kategori ini.</div>';
+  else {
+    h += '<div class="list">';
+    list.forEach(function(o, i){
+      var medal = i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : (i + 1) + '.';
+      h += '<div class="row' + (akun && o.nama === akun.nama ? ' saya' : '') + '"><b style="width:30px">' + medal + '</b><span class="tx"><span style="text-transform:capitalize">' + o.nama + '</span>'
+        + '<span class="small muted"> · ' + o.tes + ' tes · ' + fmtWaktu(o.durasi) + '</span></span><b>' + o.nilai + '</b></div>';
+    });
+    h += '</div>';
+  }
+  h += '<div class="note">Urutan: nilai tertinggi, lalu jumlah tes terbanyak, lalu waktu tercepat.</div><div class="stack"><button class="btn" data-a="segarkanPeringkat">Muat ulang</button><button class="btn" data-a="home">Kembali ke menu</button></div></main>';
+  app.innerHTML = h;
+  var sel = document.getElementById("pilihMateri");
+  if (sel) sel.addEventListener("change", function(){ if (sel.value) { st.modePeringkat = sel.value; render(); } });
+}
+
 function render(){
-  if (st.view === "kuis") renderKuis();
+  if (st.view !== "tes") clearInterval(detikTimer);
+  if (!akun) { renderLogin(); return; }
+  if (st.view === "tes" && !(store.tes[st.keyTes] && store.tes[st.keyTes].aktif)) st.view = "tesHasil";
+  if (st.view === "tesIntro") renderTesIntro();
+  else if (st.view === "tes") renderTes();
+  else if (st.view === "tesHasil") renderTesHasil();
+  else if (st.view === "rapor") renderRapor();
+  else if (st.view === "peringkat") renderPeringkat();
+  else if (st.view === "kuis") renderKuis();
   else if (st.view === "rekap") renderRekap();
   else if (st.view === "kartu") renderKartu();
   else renderHome();
@@ -507,7 +1050,27 @@ function jawab(n){
 app.addEventListener("click", function(ev){
   var b = ev.target.closest("[data-a]"); if (!b || b.disabled) return;
   var a = b.getAttribute("data-a"), n = parseInt(b.getAttribute("data-n"), 10);
-  if (a === "home") { st.view = "home"; render(); window.scrollTo(0, 0); }
+  if (a === "home") { if (st.view === "tes") { catatWaktu(); simpan(); } st.view = "home"; st.habis = null; render(); window.scrollTo(0, 0); }
+  else if (a === "masuk") { var nm = (document.getElementById("inNama").value || "").trim().toLowerCase(), pw = document.getElementById("inPw").value || ""; if (!nm || !pw) { st.pesanLogin = "Isi nama dan sandi."; render(); return; } masuk(nm, pw); }
+  else if (a === "keluar") keluar();
+  else if (a === "tesBuka") bukaTesIntro(b.getAttribute("data-k"));
+  else if (a === "mulaiTes" || a === "mulaiTesUlang") { st.habis = null; mulaiTes(); }
+  else if (a === "keTes") pindahTes(n);
+  else if (a === "prevTes") pindahTes(store.tes[st.keyTes].aktif.cur - 1);
+  else if (a === "nextTes") pindahTes(store.tes[st.keyTes].aktif.cur + 1);
+  else if (a === "pilihTes") { var ak = store.tes[st.keyTes].aktif; ak.jawab[ak.cur] = n; simpan(); render(); }
+  else if (a === "tandaTes") { var ak2 = store.tes[st.keyTes].aktif, tt = ak2.tanda, kk = tt.indexOf(ak2.cur); if (kk >= 0) tt.splice(kk, 1); else tt.push(ak2.cur); simpan(); render(); }
+  else if (a === "konfirmSelesai") { st.konfirmSelesai = true; render(); window.scrollTo(0, document.body.scrollHeight); }
+  else if (a === "batalSelesai") { st.konfirmSelesai = false; render(); }
+  else if (a === "selesaiTes") { akhiriTes(st.keyTes, st.soalTes, false); st.lihatResmi = store.tes[st.keyTes].percobaan === 1; st.konfirmSelesai = false; st.view = "tesHasil"; render(); window.scrollTo(0, 0); }
+  else if (a === "lihatHasil") { st.lihatResmi = true; st.view = "tesHasil"; render(); window.scrollTo(0, 0); }
+  else if (a === "lihatResmi") { st.lihatResmi = true; render(); }
+  else if (a === "lihatTerakhir") { st.lihatResmi = false; render(); }
+  else if (a === "tutupHabis") { st.habis = null; render(); }
+  else if (a === "rapor") { st.raporSub = b.getAttribute("data-s"); st.raporSiap = false; st.view = "rapor"; render(); window.scrollTo(0, 0); }
+  else if (a === "peringkat") { st.dataPeringkat = null; st.view = "peringkat"; render(); window.scrollTo(0, 0); }
+  else if (a === "segarkanPeringkat") { st.dataPeringkat = null; render(); }
+  else if (a === "modePeringkat") { st.modePeringkat = b.getAttribute("data-m"); render(); }
   else if (a === "tab") { store.tab = b.getAttribute("data-t"); simpan(); render(); }
   else if (a === "kartu") { st.kartu = b.getAttribute("data-id"); st.kembali = b.getAttribute("data-b") || "home"; st.view = "kartu"; render(); window.scrollTo(0, 0); }
   else if (a === "kembali") { st.view = st.kembali; render(); window.scrollTo(0, 0); }
@@ -548,7 +1111,14 @@ app.addEventListener("click", function(ev){
 });
 
 document.addEventListener("keydown", function(e){
-  if (st.view !== "kuis" || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|SELECT|TEXTAREA/.test((e.target || {}).tagName || "")) return;
+  if (st.view === "tes") {
+    var kt = e.key.toUpperCase(), ak3 = store.tes[st.keyTes] && store.tes[st.keyTes].aktif; if (!ak3) return;
+    if (HURUF.indexOf(kt) >= 0 && kt.length === 1) { ak3.jawab[ak3.cur] = HURUF.indexOf(kt); simpan(); render(); }
+    else if (e.key === "ArrowRight") pindahTes(ak3.cur + 1); else if (e.key === "ArrowLeft") pindahTes(ak3.cur - 1);
+    return;
+  }
+  if (st.view !== "kuis") return;
   var k = e.key.toUpperCase();
   if (HURUF.indexOf(k) >= 0 && k.length === 1) jawab(HURUF.indexOf(k));
   else if (e.key === "ArrowRight") document.querySelector('[data-a="next"]').click();
@@ -556,7 +1126,18 @@ document.addEventListener("keydown", function(e){
 });
 
 if (!KAT) app.innerHTML = '<main><div class="box">File katalog.js tidak ditemukan.</div></main>';
-else render();
+else {
+  if (!akun) st.view = "login";
+  render();
+  periksaTesHabis();
+  if (akun && akun.token) panggil({ aksi: "ambil", nama: akun.nama, token: akun.token }).then(function(r){
+    if (!r.ok) { if (r.galat === "sesi") sesiHabis(); return; }
+    var sebelum = JSON.stringify(store);
+    store = gabung(store, r.progres);
+    if (JSON.stringify(store) !== sebelum) { simpan(); if (st.view === "home") render(); }
+    kirimAntrian();
+  }).catch(function(){});
+}
 })();
 </script>
 </body>
